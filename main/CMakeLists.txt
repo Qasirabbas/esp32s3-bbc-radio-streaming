@@ -1,0 +1,24 @@
+idf_component_register(
+    SRCS 
+        "main.cc"
+        "audio_streamer.cc"
+        "wifi_manager/wifi_manager.cc"
+        "serial_commands/serial_commands.cc"
+        "fan_controller/fan_controller.cc"
+    INCLUDE_DIRS 
+        "."
+        "wifi_manager"
+        "serial_commands"
+        "audio_codec"
+        "audio_decoder"
+        "audio_processor"
+        "fan_controller"
+    REQUIRES 
+        nvs_flash
+        esp_http_client
+        esp_wifi
+        driver
+        esp_event
+        libhelix-mp3
+        esp-tls
+)

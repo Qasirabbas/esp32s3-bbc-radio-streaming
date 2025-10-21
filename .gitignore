@@ -1,0 +1,50 @@
+# Build directories
+build/
+cmake-build-*/
+
+# ESP-IDF generated files
+sdkconfig.old
+dependencies.lock
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Audio files (except for small test files)
+*.mp3
+*.wav
+*.aac
+*.flac
+
+# Documentation build files
+docs/html/
+docs/latex/
+
+# Backup files
+*.backup
+*.bak
+*.orig
+
+# Compiled binaries
+*.bin
+*.elf
+*.map
